@@ -1,5 +1,5 @@
 import React from "react";
-import { Navbar } from "./Divs/Navbar";
+import Navbar from "./Divs/Navbar";
 
 const App = () => {
   return (
