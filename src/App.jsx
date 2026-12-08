@@ -6,6 +6,7 @@ const App = () => {
     <>
       <Navbar />
       <div>
+        <p>This is not working</p>
         <h1 className="text-blue-500 font-sans text-5xl tracking-wider">
           Hello there react
         </h1>
